@@ -1,0 +1,11 @@
+// sequelize-cli loads this file with require(), so it stays CommonJS.
+// Migrations, seeders and the CLI DB config use the .cjs extension because
+// the rest of the backend is ES modules ("type": "module").
+const path = require('path');
+
+module.exports = {
+  config: path.resolve('src', 'config', 'database.cjs'),
+  'models-path': path.resolve('src', 'models'),
+  'migrations-path': path.resolve('src', 'migrations'),
+  'seeders-path': path.resolve('src', 'seeders'),
+};
